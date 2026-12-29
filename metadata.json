@@ -1,0 +1,6 @@
+{
+  "name": "Kashliwal Sadan",
+  "description": "A peaceful guest house and pilgrimage stay in Birangara, near Parasnath Hill and Madhuban, Jharkhand (PIN: 825329). Call 090512 98571 to confirm room availability and rates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
